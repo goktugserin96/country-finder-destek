@@ -19,13 +19,13 @@ nav { margin-top:32px; color:var(--muted); font-size:.95em; }
 <p><em>Last updated: 16 December 2026</em></p>
 <h2>The short version</h2>
 <p>The game itself collects nothing. There are no accounts, no sign-in, and no servers. Your scores, streaks and passport live only on your device.</p>
-<p>The exceptions are advertising, which is handled by Google AdMob; Pro, which is bought through the App Store; and duels on the same Wi-Fi, where two phones talk to each other directly.</p>
+<p>The exceptions are advertising, which is handled by Google AdMob; Pro, which is bought through the App Store; and duels between two phones: on the same Wi-Fi they talk to each other directly, and online they talk through our relay.</p>
 <h2>What stays on your device</h2>
 <p>Country Finder stores the following locally, using the operating system's standard app preferences. It never leaves your phone, and it is deleted when you uninstall the app or reset your statistics in Settings.</p>
 <ul><li>Games played, won and lost, and your guess distribution</li><li>Current and best daily streak</li><li>Scores and best scores</li><li>Which daily puzzles you have completed</li><li>Which countries you have collected in your passport</li><li>Your settings: theme, language, vibration, hard mode</li></ul>
 <h2>What the app sends</h2>
 <p>The game's country data and world map ship inside the app, so playing requires no connection and sends nothing anywhere.</p>
-<p>The app reaches the internet to load ads, and to ask the App Store which version is the latest, so it can tell you when an update is needed; that request carries nothing about you. A Pro subscription is checked with the App Store on your device, and a duel between two phones nearby connects them over your local network only. Both are described below.</p>
+<p>The app reaches the internet to load ads, and to ask the App Store which version is the latest, so it can tell you when an update is needed; that request carries nothing about you. A Pro subscription is checked with the App Store on your device, a duel between two phones nearby connects them over your local network only, and an online duel goes through our relay. They are described below.</p>
 <h2>Advertising</h2>
 <p>Ads are served by <strong>Google AdMob</strong>. To do that, AdMob may collect and process data such as your device's advertising identifier, IP address, device model and operating system version, and how you interact with the ads it shows.</p>
 <p>That processing is governed by Google's policies, not this one:</p>
@@ -37,6 +37,7 @@ nav { margin-top:32px; color:var(--muted); font-size:.95em; }
 <p>Pro is bought and managed through the App Store with your Apple Account. Apple takes the payment: the app never sees your card details or your Apple Account. It only checks on your device whether a Pro subscription is active, and remembers the answer so that Pro also works offline.</p>
 <h2>Duels</h2>
 <p>A duel on the same Wi-Fi or hotspot connects the two phones directly over your local network, with no server in between. They exchange only what the game needs: each player's flag, the questions, and the answers with their timings. No name, account or contact detail is sent, and nothing is kept after the duel. On iPhone, the system asks your permission before the app looks for phones on your network. A duel on one phone sends nothing at all.</p>
+<p>An online duel goes through our relay, a small server that runs on Cloudflare. It passes the same game messages between the two phones (the flags, the questions and the answers) and nothing else. It keeps nothing, and the room code stops working when the duel ends. Like any server, it sees the two phones' IP addresses while the duel lasts; Cloudflare, which runs it, handles them under its own privacy policy. There is no name, account or contact detail for the relay to see.</p>
 <h2>Children</h2>
 <p>Country Finder is not directed at children under 13 and does not knowingly collect personal information from them.</p>
 <h2>Sharing your result</h2>
